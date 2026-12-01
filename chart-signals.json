@@ -16845,7 +16845,7 @@
    "tf": "30m",
    "paused": true,
    "risky": true,
-   "pnl": 12.2,
+   "pnl": 12.36,
    "hit": 2,
    "hitAt": [
     1796119500000,
@@ -16853,7 +16853,7 @@
    ],
    "stop": 3647.79,
    "realized": 6.25,
-   "last": 3665.63
+   "last": 3666.11
   },
   {
    "id": "5m-1796124900000",
@@ -16876,7 +16876,8 @@
    "limit": true,
    "tf": "5m",
    "paused": true,
-   "risky": true
+   "risky": true,
+   "pnl": 0
   }
  ],
  "brakes": {
@@ -16889,7 +16890,7 @@
    "until": null
   }
  },
- "updatedAt": 1796124921581,
+ "updatedAt": 1796124947063,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1795791321742
