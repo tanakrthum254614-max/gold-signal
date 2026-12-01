@@ -16835,14 +16835,14 @@
    ],
    "stop": 3616.15,
    "realized": 6.25,
-   "pnl": 8.87,
-   "last": 3608.2999999999997
+   "pnl": 11.34,
+   "last": 3600.89
   },
   {
    "id": "30m-1796088600000",
    "createdAt": 1796088600000,
    "expiresAt": 1796157900000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1796088600000,
    "side": "SELL",
    "entry": 3612.73,
@@ -16873,7 +16873,7 @@
    "until": null
   }
  },
- "updatedAt": 1796091944751,
+ "updatedAt": 1796092221786,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1795791321742
