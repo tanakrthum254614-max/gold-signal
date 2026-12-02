@@ -2,34 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "15m-1792519200000",
-   "createdAt": 1792519200000,
-   "expiresAt": 1792525500000,
-   "status": "expired",
-   "entryAt": 1792519500000,
-   "side": "SELL",
-   "entry": 4127.83,
-   "sl": 4142.83,
-   "tps": [
-    4124.08,
-    4112.83,
-    4097.83
-   ],
-   "tp": 4124.08,
-   "score": -4,
-   "priceAtSignal": 4122.83,
-   "fillBy": 1792522800000,
-   "limit": true,
-   "tf": "15m",
-   "risky": true,
-   "pnl": 0,
-   "hit": 0,
-   "hitAt": [],
-   "stop": 4142.83,
-   "realized": 0,
-   "last": 4127.64
-  },
-  {
    "id": "5m-1792521900000",
    "createdAt": 1792521900000,
    "expiresAt": 1792525500000,
@@ -16900,7 +16872,7 @@
    "id": "5m-1796220300000",
    "createdAt": 1796220300000,
    "expiresAt": 1796244300000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796220600000,
    "side": "BUY",
    "entry": 3650.69,
@@ -16918,19 +16890,45 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 5.57,
+   "pnl": 1.25,
    "hit": 1,
    "hitAt": [
     1796222700000
    ],
    "stop": 3650.69,
    "realized": 1.25,
-   "last": 3657.17
+   "last": 3657.17,
+   "closedBy": "be",
+   "exitPrice": 3650.69,
+   "exitAt": 1796223600000
+  },
+  {
+   "id": "5m-1796223900000",
+   "createdAt": 1796223900000,
+   "expiresAt": 1796244300000,
+   "status": "pending",
+   "entryAt": 1796223900000,
+   "side": "BUY",
+   "entry": 3648.55,
+   "sl": 3633.55,
+   "tps": [
+    3652.3,
+    3663.55,
+    3678.55
+   ],
+   "tp": 3652.3,
+   "score": 5,
+   "priceAtSignal": 3653.55,
+   "fillBy": 1796227500000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
   "5m": {
-   "why": "ชนะ 55% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
+   "why": "ชนะ 60% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
    "until": null
   },
   "30m": {
@@ -16938,7 +16936,7 @@
    "until": null
   }
  },
- "updatedAt": 1796223622162,
+ "updatedAt": 1796223922147,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1795791321742
