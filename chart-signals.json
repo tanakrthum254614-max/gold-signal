@@ -16848,8 +16848,8 @@
    "id": "5m-1796178300000",
    "createdAt": 1796178300000,
    "expiresAt": 1796244300000,
-   "status": "pending",
-   "entryAt": 1796178300000,
+   "status": "active",
+   "entryAt": 1796179800000,
    "side": "SELL",
    "entry": 3586.75,
    "sl": 3601.75,
@@ -16866,14 +16866,19 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 0
+   "pnl": 0.6,
+   "hit": 0,
+   "hitAt": [],
+   "stop": 3601.75,
+   "realized": 0,
+   "last": 3586.15
   },
   {
    "id": "30m-1796178600000",
    "createdAt": 1796178600000,
    "expiresAt": 1796244300000,
-   "status": "pending",
-   "entryAt": 1796178600000,
+   "status": "active",
+   "entryAt": 1796179500000,
    "side": "SELL",
    "entry": 3586.15,
    "sl": 3601.15,
@@ -16890,7 +16895,12 @@
    "tf": "30m",
    "paused": true,
    "risky": true,
-   "pnl": 0
+   "pnl": 0,
+   "hit": 0,
+   "hitAt": [],
+   "stop": 3601.15,
+   "realized": 0,
+   "last": 3586.15
   }
  ],
  "brakes": {
@@ -16903,7 +16913,7 @@
    "until": null
   }
  },
- "updatedAt": 1796178921800,
+ "updatedAt": 1796179821713,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1795791321742
