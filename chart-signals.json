@@ -16945,12 +16945,14 @@
    "fillBy": 1796295600000,
    "limit": true,
    "tf": "1h",
-   "pnl": 0.75,
-   "hit": 0,
-   "hitAt": [],
-   "stop": 3617.78,
-   "realized": 0,
-   "last": 3648.53
+   "pnl": 5.97,
+   "hit": 1,
+   "hitAt": [
+    1796276700000
+   ],
+   "stop": 3647.78,
+   "realized": 2.5,
+   "last": 3652.98
   }
  ],
  "brakes": {
@@ -16959,8 +16961,8 @@
    "until": null
   }
  },
- "updatedAt": 1796276721511,
+ "updatedAt": 1796277021492,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1796274021965
+ "lineAt": 1796277021492
 }
