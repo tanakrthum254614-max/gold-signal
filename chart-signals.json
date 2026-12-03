@@ -2,39 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1792567200000",
-   "createdAt": 1792567200000,
-   "expiresAt": 1792611900000,
-   "status": "win",
-   "entryAt": 1792567500000,
-   "side": "SELL",
-   "entry": 4121.58,
-   "sl": 4136.58,
-   "tps": [
-    4117.83,
-    4106.58,
-    4091.58
-   ],
-   "tp": 4117.83,
-   "score": -3,
-   "priceAtSignal": 4116.58,
-   "fillBy": 1792569000000,
-   "limit": true,
-   "tf": "5m",
-   "risky": true,
-   "hit": 1,
-   "hitAt": [
-    1792576800000
-   ],
-   "stop": 4121.58,
-   "realized": 1.25,
-   "pnl": 1.25,
-   "last": 4120.719999999999,
-   "closedBy": "be",
-   "exitPrice": 4121.58,
-   "exitAt": 1792578600000
-  },
-  {
    "id": "5m-1792580400000",
    "createdAt": 1792580400000,
    "expiresAt": 1792611900000,
@@ -16962,7 +16929,7 @@
    "id": "5m-1796312100000",
    "createdAt": 1796312100000,
    "expiresAt": 1796330700000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796312100000,
    "side": "BUY",
    "entry": 3759.68,
@@ -16986,13 +16953,39 @@
    ],
    "stop": 3759.68,
    "realized": 1.25,
-   "pnl": 1.64,
-   "last": 3760.26
+   "pnl": 1.25,
+   "last": 3760.26,
+   "closedBy": "be",
+   "exitPrice": 3759.68,
+   "exitAt": 1796312700000
+  },
+  {
+   "id": "5m-1796313000000",
+   "createdAt": 1796313000000,
+   "expiresAt": 1796330700000,
+   "status": "pending",
+   "entryAt": 1796313000000,
+   "side": "BUY",
+   "entry": 3756.99,
+   "sl": 3741.99,
+   "tps": [
+    3760.74,
+    3771.99,
+    3786.99
+   ],
+   "tp": 3760.74,
+   "score": 4,
+   "priceAtSignal": 3761.99,
+   "fillBy": 1796316600000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
   "5m": {
-   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
+   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 85%)",
    "until": null
   },
   "30m": {
@@ -17000,7 +16993,7 @@
    "until": null
   }
  },
- "updatedAt": 1796312722288,
+ "updatedAt": 1796313022094,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796280621552
