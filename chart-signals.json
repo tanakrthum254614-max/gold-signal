@@ -16929,8 +16929,8 @@
    "id": "1h-1796274000000",
    "createdAt": 1796274000000,
    "expiresAt": 1796330700000,
-   "status": "pending",
-   "entryAt": 1796274000000,
+   "status": "active",
+   "entryAt": 1796275500000,
    "side": "BUY",
    "entry": 3647.78,
    "sl": 3617.78,
@@ -16945,7 +16945,12 @@
    "fillBy": 1796295600000,
    "limit": true,
    "tf": "1h",
-   "pnl": 0
+   "pnl": 2.34,
+   "hit": 0,
+   "hitAt": [],
+   "stop": 3617.78,
+   "realized": 0,
+   "last": 3650.1200000000003
   }
  ],
  "brakes": {
@@ -16954,7 +16959,7 @@
    "until": null
   }
  },
- "updatedAt": 1796274321897,
+ "updatedAt": 1796275821977,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796274021965
