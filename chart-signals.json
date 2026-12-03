@@ -16960,7 +16960,7 @@
    "id": "30m-1796302800000",
    "createdAt": 1796302800000,
    "expiresAt": 1796330700000,
-   "status": "active",
+   "status": "pending",
    "entryAt": 1796302800000,
    "side": "BUY",
    "entry": 3752.25,
@@ -16985,7 +16985,7 @@
    ],
    "stop": 3752.25,
    "realized": 6.25,
-   "pnl": 13.52,
+   "pnl": 0,
    "last": 3774.06
   }
  ],
@@ -16999,7 +16999,7 @@
    "until": null
   }
  },
- "updatedAt": 1796303722151,
+ "updatedAt": 1796304022269,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796280621552
