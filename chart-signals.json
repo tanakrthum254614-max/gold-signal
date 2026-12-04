@@ -16957,13 +16957,14 @@
    "fillBy": 1796349600000,
    "limit": true,
    "tf": "5m",
-   "risky": true
+   "risky": true,
+   "pnl": 0
   },
   {
    "id": "15m-1796346000000",
    "createdAt": 1796346000000,
    "expiresAt": 1796417100000,
-   "status": "pending",
+   "status": "active",
    "entryAt": 1796346000000,
    "side": "BUY",
    "entry": 3737.96,
@@ -16979,7 +16980,15 @@
    "fillBy": 1796349600000,
    "limit": true,
    "tf": "15m",
-   "risky": true
+   "risky": true,
+   "hit": 1,
+   "hitAt": [
+    1796346300000
+   ],
+   "stop": 3737.96,
+   "realized": 1.25,
+   "pnl": 7.66,
+   "last": 3747.58
   }
  ],
  "brakes": {
@@ -16988,8 +16997,14 @@
    "until": null
   }
  },
- "updatedAt": 1796346021522,
+ "updatedAt": 1796346321733,
  "resetAt": 1792460907843,
- "lineQueue": [],
+ "lineQueue": [
+  {
+   "at": 1796346321733,
+   "tf": "15m",
+   "text": "✅ 15 นาที 🟢 Buy (เข้า 3,737.96) ถึง TP1 3,741.71 แล้ว\n→ เลื่อน SL ไปที่ทุน 3,737.96 · ที่เหลือถือต่อไป TP2 3,752.96"
+  }
+ ],
  "lineAt": 1796346021522
 }
