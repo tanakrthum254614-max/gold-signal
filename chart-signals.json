@@ -17010,7 +17010,7 @@
    "id": "15m-1796624100000",
    "createdAt": 1796624100000,
    "expiresAt": 1796676300000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796625000000,
    "side": "BUY",
    "entry": 3766.08,
@@ -17027,14 +17027,17 @@
    "limit": true,
    "tf": "15m",
    "risky": true,
-   "pnl": 1.54,
+   "pnl": 1.25,
    "hit": 1,
    "hitAt": [
     1796625300000
    ],
    "stop": 3766.08,
    "realized": 1.25,
-   "last": 3766.5099999999998
+   "last": 3766.5099999999998,
+   "closedBy": "be",
+   "exitPrice": 3766.08,
+   "exitAt": 1796626200000
   },
   {
    "id": "5m-1796625300000",
@@ -17066,7 +17069,7 @@
    "until": null
   }
  },
- "updatedAt": 1796626222016,
+ "updatedAt": 1796626521060,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796625621156
