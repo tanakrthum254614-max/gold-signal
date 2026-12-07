@@ -2,29 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "30m-1792659600000",
-   "createdAt": 1792659600000,
-   "expiresAt": 1792698300000,
-   "status": "expired",
-   "entryAt": 1792659600000,
-   "side": "SELL",
-   "entry": 4090.57,
-   "sl": 4105.57,
-   "tps": [
-    4086.82,
-    4075.57,
-    4060.57
-   ],
-   "tp": 4086.82,
-   "score": -6,
-   "priceAtSignal": 4085.57,
-   "fillBy": 1792663200000,
-   "limit": true,
-   "tf": "30m",
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "5m-1792662600000",
    "createdAt": 1792662600000,
    "expiresAt": 1792698300000,
@@ -17007,7 +16984,7 @@
    "id": "30m-1796632200000",
    "createdAt": 1796632200000,
    "expiresAt": 1796676300000,
-   "status": "active",
+   "status": "loss",
    "entryAt": 1796636100000,
    "side": "BUY",
    "entry": 3786.54,
@@ -17025,18 +17002,21 @@
    "tf": "30m",
    "paused": true,
    "risky": true,
-   "pnl": -5.25,
+   "pnl": -15,
    "hit": 0,
    "hitAt": [],
    "stop": 3771.54,
    "realized": 0,
-   "last": 3781.29
+   "last": 3781.29,
+   "closedBy": "sl",
+   "exitPrice": 3771.54,
+   "exitAt": 1796639400000
   },
   {
    "id": "5m-1796632800000",
    "createdAt": 1796632800000,
    "expiresAt": 1796676300000,
-   "status": "active",
+   "status": "loss",
    "entryAt": 1796636100000,
    "side": "BUY",
    "entry": 3785.43,
@@ -17053,12 +17033,37 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": -4.14,
+   "pnl": -15,
    "hit": 0,
    "hitAt": [],
    "stop": 3770.43,
    "realized": 0,
-   "last": 3781.29
+   "last": 3781.29,
+   "closedBy": "sl",
+   "exitPrice": 3770.43,
+   "exitAt": 1796639400000
+  },
+  {
+   "id": "5m-1796639700000",
+   "createdAt": 1796639700000,
+   "expiresAt": 1796676300000,
+   "status": "pending",
+   "entryAt": 1796639700000,
+   "side": "BUY",
+   "entry": 3764.3,
+   "sl": 3749.3,
+   "tps": [
+    3768.05,
+    3779.3,
+    3794.3
+   ],
+   "tp": 3768.05,
+   "score": 2,
+   "priceAtSignal": 3769.3,
+   "fillBy": 1796643300000,
+   "limit": true,
+   "tf": "5m",
+   "risky": true
   }
  ],
  "brakes": {
@@ -17067,8 +17072,8 @@
    "until": null
   }
  },
- "updatedAt": 1796639421248,
+ "updatedAt": 1796639721562,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1796634322414
+ "lineAt": 1796639721562
 }
