@@ -17009,7 +17009,7 @@
    "id": "15m-1796627700000",
    "createdAt": 1796627700000,
    "expiresAt": 1796676300000,
-   "status": "active",
+   "status": "expired",
    "entryAt": 1796627700000,
    "side": "BUY",
    "entry": 3762.9,
@@ -17033,7 +17033,7 @@
    ],
    "stop": 3762.9,
    "realized": 6.25,
-   "pnl": 14.63,
+   "pnl": 0,
    "last": 3788.0400000000004
   },
   {
@@ -17066,7 +17066,7 @@
    "until": null
   }
  },
- "updatedAt": 1796631321634,
+ "updatedAt": 1796631621958,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796629221942
