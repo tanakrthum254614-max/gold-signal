@@ -2,29 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "15m-1792655100000",
-   "createdAt": 1792655100000,
-   "expiresAt": 1792698300000,
-   "status": "expired",
-   "entryAt": 1792655100000,
-   "side": "SELL",
-   "entry": 4095.58,
-   "sl": 4110.58,
-   "tps": [
-    4091.83,
-    4080.58,
-    4065.58
-   ],
-   "tp": 4091.83,
-   "score": -6,
-   "priceAtSignal": 4090.58,
-   "fillBy": 1792658700000,
-   "limit": true,
-   "tf": "15m",
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "5m-1792656000000",
    "createdAt": 1792656000000,
    "expiresAt": 1792698300000,
@@ -17043,8 +17020,8 @@
    "id": "5m-1796625300000",
    "createdAt": 1796625300000,
    "expiresAt": 1796676300000,
-   "status": "pending",
-   "entryAt": 1796625300000,
+   "status": "active",
+   "entryAt": 1796626500000,
    "side": "BUY",
    "entry": 3762.73,
    "sl": 3747.73,
@@ -17060,7 +17037,33 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": 0
+   "pnl": 2.46,
+   "hit": 0,
+   "hitAt": [],
+   "stop": 3747.73,
+   "realized": 0,
+   "last": 3765.19
+  },
+  {
+   "id": "1h-1796626800000",
+   "createdAt": 1796626800000,
+   "expiresAt": 1796676300000,
+   "status": "pending",
+   "entryAt": 1796626800000,
+   "side": "BUY",
+   "entry": 3758.77,
+   "sl": 3728.77,
+   "tps": [
+    3766.27,
+    3788.77,
+    3818.77
+   ],
+   "tp": 3766.27,
+   "score": 4,
+   "priceAtSignal": 3764.77,
+   "fillBy": 1796648400000,
+   "limit": true,
+   "tf": "1h"
   }
  ],
  "brakes": {
@@ -17069,8 +17072,14 @@
    "until": null
   }
  },
- "updatedAt": 1796626521060,
+ "updatedAt": 1796626822118,
  "resetAt": 1792460907843,
- "lineQueue": [],
+ "lineQueue": [
+  {
+   "at": 1796626822118,
+   "tf": "1h",
+   "text": "⏱️ สัญญาณ 1 ชม. (ระบบหลัก) · 🟢 ซื้อ (BUY)\n📥 รอเข้าที่ 3,758.77 (ราคาตอนนี้ 3,764.77 · รอย่อ $6) ภายใน 6 ชม. — ตั้ง Buy Limit ที่ราคานี้ (อย่าเข้าทันที) · ราคาไม่ถึง = ยกเลิก\nSL 3,728.77 · TP1 3,766.27 · TP2 3,788.77 · TP3 3,818.77\nแท่ง 13:00 ปิดแล้ว · คะแนน +4 · ทดสอบชนะ 88% (ไม่รับประกัน)\nhttps://gold-signal.gold-signal.workers.dev/#chart"
+  }
+ ],
  "lineAt": 1796625621156
 }
