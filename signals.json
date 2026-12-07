@@ -1805,9 +1805,40 @@
    ],
    "stop": 3730.84,
    "pnl": 21.67
+  },
+  {
+   "id": "2026-12-07",
+   "createdAt": 1796629792556,
+   "expiresAt": 1796676300000,
+   "rule": "market-trend",
+   "trendScore": 2,
+   "priceAtSignal": 3770.21,
+   "advisory": true,
+   "why": [
+    "investing.com วิเคราะห์ 8 ช่วงเวลา: บอก “ลง” 2 · “ขึ้น” 5",
+    "แนวโน้ม ระยะสั้น ขาขึ้น · ระยะกลาง ขาขึ้นแรง · ระยะยาว ขาลง",
+    "ทองแกว่งเฉลี่ยวันละ ~$107.68"
+   ],
+   "source": "investing.com",
+   "alerts": {
+    "entry": 1796629792556
+   },
+   "market": true,
+   "side": "BUY",
+   "entry": 3770.21,
+   "sl": 3755.21,
+   "tps": [
+    3785.21,
+    3790.21,
+    3800.21
+   ],
+   "tp": 3785.21,
+   "stars": 3,
+   "status": "active",
+   "entryAt": 1796629792556
   }
  ],
- "updatedAt": 1796353242330,
+ "updatedAt": 1796629792556,
  "summary": {
   "total": 43,
   "traded": 43,
