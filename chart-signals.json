@@ -17100,8 +17100,8 @@
    "hitAt": [],
    "stop": 3767.59,
    "realized": 0,
-   "pnl": 0.08,
-   "last": 3782.67
+   "pnl": -6.14,
+   "last": 3776.45
   }
  ],
  "brakes": {
@@ -17114,7 +17114,7 @@
    "until": null
   }
  },
- "updatedAt": 1796656548207,
+ "updatedAt": 1796656821574,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796652922049
