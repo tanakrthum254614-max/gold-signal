@@ -2,39 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "15m-1792671300000",
-   "createdAt": 1792671300000,
-   "expiresAt": 1792698300000,
-   "status": "win",
-   "entryAt": 1792672200000,
-   "side": "SELL",
-   "entry": 4076.23,
-   "sl": 4091.23,
-   "tps": [
-    4072.48,
-    4061.23,
-    4046.23
-   ],
-   "tp": 4072.48,
-   "score": -5,
-   "priceAtSignal": 4071.23,
-   "fillBy": 1792674900000,
-   "limit": true,
-   "tf": "15m",
-   "risky": true,
-   "pnl": 1.25,
-   "hit": 1,
-   "hitAt": [
-    1792672500000
-   ],
-   "stop": 4076.23,
-   "realized": 0,
-   "last": 4084.2699999999995,
-   "closedBy": "be",
-   "exitPrice": 4076.23,
-   "exitAt": 1792672800000
-  },
-  {
    "id": "30m-1792672200000",
    "createdAt": 1792672200000,
    "expiresAt": 1792698300000,
@@ -17078,7 +17045,7 @@
    "id": "5m-1796656200000",
    "createdAt": 1796656200000,
    "expiresAt": 1796676300000,
-   "status": "active",
+   "status": "loss",
    "entryAt": 1796656200000,
    "side": "BUY",
    "entry": 3782.59,
@@ -17100,13 +17067,39 @@
    "hitAt": [],
    "stop": 3767.59,
    "realized": 0,
-   "pnl": -14.22,
-   "last": 3768.37
+   "pnl": -15,
+   "last": 3768.37,
+   "closedBy": "sl",
+   "exitPrice": 3767.59,
+   "exitAt": 1796658000000
+  },
+  {
+   "id": "5m-1796658300000",
+   "createdAt": 1796658300000,
+   "expiresAt": 1796676300000,
+   "status": "pending",
+   "entryAt": 1796658300000,
+   "side": "BUY",
+   "entry": 3760.04,
+   "sl": 3745.04,
+   "tps": [
+    3763.79,
+    3775.04,
+    3790.04
+   ],
+   "tp": 3763.79,
+   "score": 2,
+   "priceAtSignal": 3765.04,
+   "fillBy": 1796661900000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
   "5m": {
-   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 85%)",
+   "why": "ชนะ 65% ใน 20 รายการล่าสุด (ทดสอบ 85%)",
    "until": null
   },
   "30m": {
@@ -17114,7 +17107,7 @@
    "until": null
   }
  },
- "updatedAt": 1796658059446,
+ "updatedAt": 1796658321827,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796652922049
