@@ -17101,7 +17101,8 @@
    "priceAtSignal": 3772.7,
    "fillBy": 1796742000000,
    "limit": true,
-   "tf": "1h"
+   "tf": "1h",
+   "pnl": 0
   }
  ],
  "brakes": {
@@ -17110,7 +17111,7 @@
    "until": null
   }
  },
- "updatedAt": 1796720421686,
+ "updatedAt": 1796720448716,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796720421686
