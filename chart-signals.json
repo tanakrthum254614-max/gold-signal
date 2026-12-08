@@ -17079,14 +17079,14 @@
    "fillBy": 1796742000000,
    "limit": true,
    "tf": "1h",
-   "pnl": 12.03,
+   "pnl": 9.02,
    "hit": 1,
    "hitAt": [
     1796723700000
    ],
    "stop": 3766.7,
    "realized": 2.5,
-   "last": 3781
+   "last": 3776.48
   },
   {
    "id": "5m-1796721900000",
@@ -17109,14 +17109,14 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": 4.84,
+   "pnl": 1.82,
    "hit": 1,
    "hitAt": [
     1796723700000
    ],
    "stop": 3775.62,
    "realized": 1.25,
-   "last": 3781
+   "last": 3776.48
   }
  ],
  "brakes": {
@@ -17125,7 +17125,7 @@
    "until": null
   }
  },
- "updatedAt": 1796726121044,
+ "updatedAt": 1796726421842,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796724320961
