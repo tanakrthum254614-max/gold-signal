@@ -16986,7 +16986,7 @@
    "id": "30m-1796742000000",
    "createdAt": 1796742000000,
    "expiresAt": 1796762700000,
-   "status": "active",
+   "status": "loss",
    "entryAt": 1796742300000,
    "side": "BUY",
    "entry": 3782.17,
@@ -17004,12 +17004,15 @@
    "tf": "30m",
    "paused": true,
    "risky": true,
-   "pnl": -11.36,
+   "pnl": -15,
    "hit": 0,
    "hitAt": [],
    "stop": 3767.17,
    "realized": 0,
-   "last": 3770.81
+   "last": 3770.81,
+   "closedBy": "sl",
+   "exitPrice": 3767.17,
+   "exitAt": 1796754600000
   },
   {
    "id": "5m-1796744700000",
@@ -17099,12 +17102,12 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": -3.71,
+   "pnl": -5.97,
    "hit": 0,
    "hitAt": [],
    "stop": 3759.52,
    "realized": 0,
-   "last": 3770.81
+   "last": 3768.55
   },
   {
    "id": "5m-1796749200000",
@@ -17128,14 +17131,14 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 5.04,
+   "pnl": 6.54,
    "hit": 1,
    "hitAt": [
     1796751600000
    ],
    "stop": 3776.49,
    "realized": 1.25,
-   "last": 3770.81
+   "last": 3768.55
   }
  ],
  "brakes": {
@@ -17144,11 +17147,11 @@
    "until": null
   },
   "30m": {
-   "why": "ชนะ 65% ใน 20 รายการล่าสุด (ทดสอบ 89%)",
+   "why": "ชนะ 60% ใน 20 รายการล่าสุด (ทดสอบ 89%)",
    "until": null
   }
  },
- "updatedAt": 1796754622348,
+ "updatedAt": 1796754922353,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796751946395
