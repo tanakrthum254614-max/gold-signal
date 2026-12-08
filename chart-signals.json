@@ -16930,7 +16930,7 @@
    "fillBy": 1796742000000,
    "limit": true,
    "tf": "1h",
-   "pnl": 16.8,
+   "pnl": 16.28,
    "hit": 2,
    "hitAt": [
     1796739300000,
@@ -16938,7 +16938,7 @@
    ],
    "stop": 3766.7,
    "realized": 12.5,
-   "last": 3779.5899999999997
+   "last": 3778.0499999999997
   },
   {
    "id": "5m-1796721900000",
@@ -17107,19 +17107,19 @@
    "tf": "30m",
    "paused": true,
    "risky": true,
-   "pnl": -2.58,
+   "pnl": -4.12,
    "hit": 0,
    "hitAt": [],
    "stop": 3767.17,
    "realized": 0,
-   "last": 3779.5899999999997
+   "last": 3778.0499999999997
   },
   {
    "id": "5m-1796744700000",
    "createdAt": 1796744700000,
    "expiresAt": 1796762700000,
-   "status": "pending",
-   "entryAt": 1796744700000,
+   "status": "active",
+   "entryAt": 1796745000000,
    "side": "BUY",
    "entry": 3777.83,
    "sl": 3762.83,
@@ -17136,7 +17136,12 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 0
+   "pnl": 0.22,
+   "hit": 0,
+   "hitAt": [],
+   "stop": 3762.83,
+   "realized": 0,
+   "last": 3778.0499999999997
   }
  ],
  "brakes": {
@@ -17149,7 +17154,7 @@
    "until": null
   }
  },
- "updatedAt": 1796745021783,
+ "updatedAt": 1796745322221,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796739622295
