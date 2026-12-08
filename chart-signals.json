@@ -2,39 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "15m-1792721700000",
-   "createdAt": 1792721700000,
-   "expiresAt": 1792784700000,
-   "status": "win",
-   "entryAt": 1792721700000,
-   "side": "SELL",
-   "entry": 4014.92,
-   "sl": 4029.92,
-   "tps": [
-    4011.17,
-    3999.92,
-    3984.92
-   ],
-   "tp": 4011.17,
-   "score": -4,
-   "priceAtSignal": 4009.92,
-   "fillBy": 1792725300000,
-   "limit": true,
-   "tf": "15m",
-   "risky": true,
-   "hit": 1,
-   "hitAt": [
-    1792728300000
-   ],
-   "stop": 4014.92,
-   "realized": 1.25,
-   "pnl": 1.25,
-   "last": 4011.51,
-   "closedBy": "be",
-   "exitPrice": 4014.92,
-   "exitAt": 1792732200000
-  },
-  {
    "id": "5m-1792722000000",
    "createdAt": 1792722000000,
    "expiresAt": 1792784700000,
@@ -17053,7 +17020,7 @@
    "id": "5m-1796748000000",
    "createdAt": 1796748000000,
    "expiresAt": 1796762700000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796748000000,
    "side": "BUY",
    "entry": 3774.52,
@@ -17071,18 +17038,23 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": -9.41,
-   "hit": 0,
-   "hitAt": [],
-   "stop": 3759.52,
+   "pnl": 1.25,
+   "hit": 1,
+   "hitAt": [
+    1796750400000
+   ],
+   "stop": 3774.52,
    "realized": 0,
-   "last": 3765.11
+   "last": 3765.11,
+   "closedBy": "be",
+   "exitPrice": 3774.52,
+   "exitAt": 1796751300000
   },
   {
    "id": "5m-1796749200000",
    "createdAt": 1796749200000,
    "expiresAt": 1796762700000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796750100000,
    "side": "SELL",
    "entry": 3776.49,
@@ -17100,14 +17072,17 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 8.84,
+   "pnl": 1.25,
    "hit": 1,
    "hitAt": [
     1796751600000
    ],
    "stop": 3776.49,
    "realized": 1.25,
-   "last": 3765.11
+   "last": 3765.11,
+   "closedBy": "be",
+   "exitPrice": 3776.49,
+   "exitAt": 1796754000000
   },
   {
    "id": "1h-1796756400000",
@@ -17130,11 +17105,34 @@
    "limit": true,
    "tf": "1h",
    "pnl": 0
+  },
+  {
+   "id": "5m-1796758500000",
+   "createdAt": 1796758500000,
+   "expiresAt": 1796762700000,
+   "status": "pending",
+   "entryAt": 1796758500000,
+   "side": "SELL",
+   "entry": 3771.92,
+   "sl": 3786.92,
+   "tps": [
+    3768.17,
+    3756.92,
+    3741.92
+   ],
+   "tp": 3768.17,
+   "score": -3,
+   "priceAtSignal": 3766.92,
+   "fillBy": 1796760300000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
   "5m": {
-   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 85%)",
+   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
    "until": null
   },
   "30m": {
@@ -17142,7 +17140,7 @@
    "until": null
   }
  },
- "updatedAt": 1796758221624,
+ "updatedAt": 1796758521503,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796756421558
