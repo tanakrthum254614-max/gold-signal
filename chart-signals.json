@@ -2,39 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1792739400000",
-   "createdAt": 1792739400000,
-   "expiresAt": 1792784700000,
-   "status": "win",
-   "entryAt": 1792740600000,
-   "side": "SELL",
-   "entry": 4019.18,
-   "sl": 4034.18,
-   "tps": [
-    4015.43,
-    4004.18,
-    3989.18
-   ],
-   "tp": 4015.43,
-   "score": -5,
-   "priceAtSignal": 4014.18,
-   "fillBy": 1792741200000,
-   "limit": true,
-   "tf": "5m",
-   "risky": true,
-   "pnl": 1.25,
-   "hit": 1,
-   "hitAt": [
-    1792741800000
-   ],
-   "stop": 4019.18,
-   "realized": 1.25,
-   "last": 4016.54,
-   "closedBy": "be",
-   "exitPrice": 4019.18,
-   "exitAt": 1792744800000
-  },
-  {
    "id": "15m-1792743300000",
    "createdAt": 1792743300000,
    "expiresAt": 1792784700000,
@@ -17120,7 +17087,7 @@
    "id": "5m-1796803200000",
    "createdAt": 1796803200000,
    "expiresAt": 1796849100000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796803200000,
    "side": "BUY",
    "entry": 3763.08,
@@ -17138,15 +17105,40 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "hit": 2,
+   "hit": 1,
    "hitAt": [
-    1796805300000,
-    1796806800000
+    1796804400000
    ],
    "stop": 3763.08,
    "realized": 6.25,
-   "pnl": 10.98,
-   "last": 3777.28
+   "pnl": 1.25,
+   "last": 3777.28,
+   "closedBy": "be",
+   "exitPrice": 3763.08,
+   "exitAt": 1796804700000
+  },
+  {
+   "id": "5m-1796817900000",
+   "createdAt": 1796817900000,
+   "expiresAt": 1796849100000,
+   "status": "pending",
+   "entryAt": 1796817900000,
+   "side": "BUY",
+   "entry": 3770.46,
+   "sl": 3755.46,
+   "tps": [
+    3774.21,
+    3785.46,
+    3800.46
+   ],
+   "tp": 3774.21,
+   "score": 4,
+   "priceAtSignal": 3775.46,
+   "fillBy": 1796821500000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
@@ -17159,7 +17151,7 @@
    "until": null
   }
  },
- "updatedAt": 1796817622713,
+ "updatedAt": 1796817921642,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796756421558
