@@ -17175,7 +17175,7 @@
    "id": "5m-1796894400000",
    "createdAt": 1796894400000,
    "expiresAt": 1796935500000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1796894400000,
    "side": "SELL",
    "entry": 3771.07,
@@ -17199,7 +17199,7 @@
    "id": "30m-1796895000000",
    "createdAt": 1796895000000,
    "expiresAt": 1796935500000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796895000000,
    "side": "SELL",
    "entry": 3768.14,
@@ -17223,8 +17223,11 @@
    ],
    "stop": 3768.14,
    "realized": 1.25,
-   "pnl": 3.11,
-   "last": 3765.3500000000004
+   "pnl": 1.25,
+   "last": 3765.3500000000004,
+   "closedBy": "be",
+   "exitPrice": 3768.14,
+   "exitAt": 1796895900000
   }
  ],
  "brakes": {
@@ -17237,7 +17240,7 @@
    "until": null
   }
  },
- "updatedAt": 1796895943885,
+ "updatedAt": 1796896221590,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796875221569
