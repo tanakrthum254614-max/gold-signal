@@ -17200,7 +17200,8 @@
    "limit": true,
    "tf": "5m",
    "paused": true,
-   "risky": true
+   "risky": true,
+   "pnl": 0
   }
  ],
  "brakes": {
@@ -17213,7 +17214,7 @@
    "until": null
   }
  },
- "updatedAt": 1796878821758,
+ "updatedAt": 1796879122062,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796875221569
