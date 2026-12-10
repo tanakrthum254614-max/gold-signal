@@ -17147,7 +17147,7 @@
    "id": "5m-1796865300000",
    "createdAt": 1796865300000,
    "expiresAt": 1796935500000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1796865300000,
    "side": "BUY",
    "entry": 3787.85,
@@ -17171,21 +17171,20 @@
    ],
    "stop": 3787.85,
    "realized": 1.25,
-   "pnl": 4.58,
-   "last": 3792.85
+   "pnl": 1.25,
+   "last": 3792.85,
+   "closedBy": "be",
+   "exitPrice": 3787.85,
+   "exitAt": 1796866200000
   }
  ],
  "brakes": {
-  "5m": {
-   "why": "ชนะ 70% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
-   "until": null
-  },
   "30m": {
    "why": "ชนะ 65% ใน 20 รายการล่าสุด (ทดสอบ 89%)",
    "until": null
   }
  },
- "updatedAt": 1796866221970,
+ "updatedAt": 1796866521188,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796756421558
