@@ -17237,14 +17237,14 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 1.64,
+   "pnl": 1.97,
    "hit": 1,
    "hitAt": [
     1796904900000
    ],
    "stop": 3778.09,
    "realized": 1.25,
-   "last": 3778.6800000000003
+   "last": 3779.17
   }
  ],
  "brakes": {
@@ -17257,7 +17257,7 @@
    "until": null
   }
  },
- "updatedAt": 1796906421758,
+ "updatedAt": 1796906444650,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796875221569
