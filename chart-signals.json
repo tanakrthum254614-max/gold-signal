@@ -2,29 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "30m-1793082600000",
-   "createdAt": 1793082600000,
-   "expiresAt": 1793130300000,
-   "status": "expired",
-   "entryAt": 1793082600000,
-   "side": "SELL",
-   "entry": 4009.83,
-   "sl": 4024.83,
-   "tps": [
-    4006.08,
-    3994.83,
-    3979.83
-   ],
-   "tp": 4006.08,
-   "score": -6,
-   "priceAtSignal": 4004.83,
-   "fillBy": 1793086200000,
-   "limit": true,
-   "tf": "30m",
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "15m-1793087100000",
    "createdAt": 1793087100000,
    "expiresAt": 1793130300000,
@@ -17247,8 +17224,8 @@
    "id": "5m-1797008400000",
    "createdAt": 1797008400000,
    "expiresAt": 1797021900000,
-   "status": "active",
-   "entryAt": 1797009300000,
+   "status": "win",
+   "entryAt": 1797008400000,
    "side": "BUY",
    "entry": 3716.18,
    "sl": 3701.18,
@@ -17265,19 +17242,45 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 1.77,
+   "pnl": 1.25,
    "hit": 1,
    "hitAt": [
-    1797011700000
+    1797008700000
    ],
    "stop": 3716.18,
    "realized": 1.25,
-   "last": 3716.96
+   "last": 3716.96,
+   "closedBy": "be",
+   "exitPrice": 3716.18,
+   "exitAt": 1797009300000
+  },
+  {
+   "id": "5m-1797018600000",
+   "createdAt": 1797018600000,
+   "expiresAt": 1797108300000,
+   "status": "pending",
+   "entryAt": 1797018600000,
+   "side": "BUY",
+   "entry": 3716.31,
+   "sl": 3701.31,
+   "tps": [
+    3720.06,
+    3731.31,
+    3746.31
+   ],
+   "tp": 3720.06,
+   "score": 4,
+   "priceAtSignal": 3721.31,
+   "fillBy": 1797022200000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
   "5m": {
-   "why": "ชนะ 60% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
+   "why": "ชนะ 65% ใน 20 รายการล่าสุด (ทดสอบ 86%)",
    "until": null
   },
   "30m": {
@@ -17285,7 +17288,7 @@
    "until": null
   }
  },
- "updatedAt": 1797018322000,
+ "updatedAt": 1797018622063,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1796875221569
