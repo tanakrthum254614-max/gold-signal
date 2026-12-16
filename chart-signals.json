@@ -17340,7 +17340,7 @@
    ],
    "stop": 3668.24,
    "realized": 6.25,
-   "last": 3659.21
+   "last": 3659.22
   }
  ],
  "brakes": {
@@ -17349,7 +17349,7 @@
    "until": null
   }
  },
- "updatedAt": 1797423321849,
+ "updatedAt": 1797423342809,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1797417021189
