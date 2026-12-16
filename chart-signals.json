@@ -2,39 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1793149500000",
-   "createdAt": 1793149500000,
-   "expiresAt": 1793216700000,
-   "status": "win",
-   "entryAt": 1793151300000,
-   "side": "BUY",
-   "entry": 4053.34,
-   "sl": 4038.34,
-   "tps": [
-    4057.09,
-    4068.34,
-    4083.34
-   ],
-   "tp": 4057.09,
-   "score": 3,
-   "priceAtSignal": 4058.34,
-   "fillBy": 1793153100000,
-   "limit": true,
-   "tf": "5m",
-   "risky": true,
-   "pnl": 1.25,
-   "hit": 1,
-   "hitAt": [
-    1793151600000
-   ],
-   "stop": 4053.34,
-   "realized": 0,
-   "last": 4045.52,
-   "closedBy": "be",
-   "exitPrice": 4053.34,
-   "exitAt": 1793151900000
-  },
-  {
    "id": "5m-1793156700000",
    "createdAt": 1793156700000,
    "expiresAt": 1793216700000,
@@ -17277,7 +17244,7 @@
    "id": "5m-1797329100000",
    "createdAt": 1797329100000,
    "expiresAt": 1797367500000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1797330300000,
    "side": "BUY",
    "entry": 3702.87,
@@ -17294,12 +17261,39 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": -4.73,
-   "hit": 0,
-   "hitAt": [],
-   "stop": 3687.87,
+   "pnl": 1.25,
+   "hit": 1,
+   "hitAt": [
+    1797337800000
+   ],
+   "stop": 3702.87,
    "realized": 0,
-   "last": 3698.1400000000003
+   "last": 3698.1400000000003,
+   "closedBy": "be",
+   "exitPrice": 3702.87,
+   "exitAt": 1797339600000
+  },
+  {
+   "id": "5m-1797396300000",
+   "createdAt": 1797396300000,
+   "expiresAt": 1797453900000,
+   "status": "pending",
+   "entryAt": 1797396300000,
+   "side": "SELL",
+   "entry": 3689.01,
+   "sl": 3704.01,
+   "tps": [
+    3685.26,
+    3674.01,
+    3659.01
+   ],
+   "tp": 3685.26,
+   "score": -6,
+   "priceAtSignal": 3684.01,
+   "fillBy": 1797398100000,
+   "limit": true,
+   "tf": "5m",
+   "risky": true
   }
  ],
  "brakes": {
@@ -17308,8 +17302,8 @@
    "until": null
   }
  },
- "updatedAt": 1797336322165,
+ "updatedAt": 1797396420830,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1797330921100
+ "lineAt": 1797396420830
 }
