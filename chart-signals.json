@@ -17293,7 +17293,8 @@
    "fillBy": 1797398100000,
    "limit": true,
    "tf": "5m",
-   "risky": true
+   "risky": true,
+   "pnl": 0
   }
  ],
  "brakes": {
@@ -17302,7 +17303,7 @@
    "until": null
   }
  },
- "updatedAt": 1797396420830,
+ "updatedAt": 1797396622504,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1797396420830
