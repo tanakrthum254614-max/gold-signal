@@ -2,30 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1793340000000",
-   "createdAt": 1793340000000,
-   "expiresAt": 1793389500000,
-   "status": "expired",
-   "entryAt": 1793340000000,
-   "side": "SELL",
-   "entry": 3997.44,
-   "sl": 4012.44,
-   "tps": [
-    3993.69,
-    3982.44,
-    3967.44
-   ],
-   "tp": 3993.69,
-   "score": -6,
-   "priceAtSignal": 3992.44,
-   "fillBy": 1793341800000,
-   "limit": true,
-   "tf": "5m",
-   "paused": true,
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "5m-1793342100000",
    "createdAt": 1793342100000,
    "expiresAt": 1793389500000,
@@ -17201,7 +17177,7 @@
    "id": "5m-1797580800000",
    "createdAt": 1797580800000,
    "expiresAt": 1797626700000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1797580800000,
    "side": "SELL",
    "entry": 3672.54,
@@ -17218,15 +17194,19 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": 15.71,
-   "hit": 2,
+   "pnl": 16.25,
+   "hit": 3,
    "hitAt": [
     1797582600000,
-    1797584400000
+    1797584400000,
+    1797588900000
    ],
    "stop": 3672.54,
    "realized": 6.25,
-   "last": 3644.16
+   "last": 3644.16,
+   "closedBy": "tp",
+   "exitPrice": 3642.54,
+   "exitAt": 1797588900000
   },
   {
    "id": "30m-1797580800000",
@@ -17275,6 +17255,28 @@
    "paused": true,
    "risky": true,
    "pnl": 0
+  },
+  {
+   "id": "5m-1797589200000",
+   "createdAt": 1797589200000,
+   "expiresAt": 1797626700000,
+   "status": "pending",
+   "entryAt": 1797589200000,
+   "side": "SELL",
+   "entry": 3648.98,
+   "sl": 3663.98,
+   "tps": [
+    3645.23,
+    3633.98,
+    3618.98
+   ],
+   "tp": 3645.23,
+   "score": -5,
+   "priceAtSignal": 3643.98,
+   "fillBy": 1797591000000,
+   "limit": true,
+   "tf": "5m",
+   "risky": true
   }
  ],
  "brakes": {
@@ -17283,8 +17285,8 @@
    "until": null
   }
  },
- "updatedAt": 1797588922065,
+ "updatedAt": 1797589221532,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1797582622572
+ "lineAt": 1797589221532
 }
