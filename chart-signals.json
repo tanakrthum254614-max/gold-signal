@@ -17305,8 +17305,8 @@
    ],
    "stop": 3703.81,
    "realized": 1.25,
-   "pnl": 3.42,
-   "last": 3707.06
+   "pnl": 2.36,
+   "last": 3705.48
   }
  ],
  "brakes": {
@@ -17315,7 +17315,7 @@
    "until": null
   }
  },
- "updatedAt": 1797558622394,
+ "updatedAt": 1797558922362,
  "resetAt": 1792460907843,
  "lineQueue": [
   {
