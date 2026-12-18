@@ -2,61 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1793329500000",
-   "createdAt": 1793329500000,
-   "expiresAt": 1793389500000,
-   "status": "expired",
-   "entryAt": 1793330700000,
-   "side": "SELL",
-   "entry": 4003.19,
-   "sl": 4018.19,
-   "tps": [
-    3999.44,
-    3988.19,
-    3973.19
-   ],
-   "tp": 3999.44,
-   "score": -6,
-   "priceAtSignal": 3998.19,
-   "fillBy": 1793331300000,
-   "limit": true,
-   "tf": "5m",
-   "paused": true,
-   "risky": true,
-   "pnl": 0,
-   "hit": 1,
-   "hitAt": [
-    1793331000000
-   ],
-   "stop": 4003.19,
-   "realized": 1.25,
-   "last": 3999.34
-  },
-  {
-   "id": "5m-1793334300000",
-   "createdAt": 1793334300000,
-   "expiresAt": 1793389500000,
-   "status": "expired",
-   "entryAt": 1793334300000,
-   "side": "SELL",
-   "entry": 4002.91,
-   "sl": 4017.91,
-   "tps": [
-    3999.16,
-    3987.91,
-    3972.91
-   ],
-   "tp": 3999.16,
-   "score": -4,
-   "priceAtSignal": 3997.91,
-   "fillBy": 1793336100000,
-   "limit": true,
-   "tf": "5m",
-   "paused": true,
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "30m-1793334600000",
    "createdAt": 1793334600000,
    "expiresAt": 1793389500000,
@@ -17284,6 +17229,51 @@
    "tf": "5m",
    "risky": true,
    "pnl": 0
+  },
+  {
+   "id": "5m-1797580800000",
+   "createdAt": 1797580800000,
+   "expiresAt": 1797626700000,
+   "status": "pending",
+   "entryAt": 1797580800000,
+   "side": "SELL",
+   "entry": 3672.54,
+   "sl": 3687.54,
+   "tps": [
+    3668.79,
+    3657.54,
+    3642.54
+   ],
+   "tp": 3668.79,
+   "score": -5,
+   "priceAtSignal": 3667.54,
+   "fillBy": 1797582600000,
+   "limit": true,
+   "tf": "5m",
+   "risky": true
+  },
+  {
+   "id": "30m-1797580800000",
+   "createdAt": 1797580800000,
+   "expiresAt": 1797626700000,
+   "status": "pending",
+   "entryAt": 1797580800000,
+   "side": "SELL",
+   "entry": 3675.52,
+   "sl": 3690.52,
+   "tps": [
+    3671.77,
+    3660.52,
+    3645.52
+   ],
+   "tp": 3671.77,
+   "score": -4,
+   "priceAtSignal": 3670.52,
+   "fillBy": 1797584400000,
+   "limit": true,
+   "tf": "30m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
@@ -17292,14 +17282,8 @@
    "until": null
   }
  },
- "updatedAt": 1797580521937,
+ "updatedAt": 1797580822156,
  "resetAt": 1792460907843,
- "lineQueue": [
-  {
-   "at": 1797580521937,
-   "tf": "5m",
-   "text": "❌ ยกเลิก 5 นาที 🔴 Sell รอเข้าที่ 3,672.84 — ราคาไม่ถึงภายในเวลา\n→ ลบคำสั่ง Limit ที่ตั้งไว้ได้เลย"
-  }
- ],
- "lineAt": 1797579021700
+ "lineQueue": [],
+ "lineAt": 1797580822156
 }
