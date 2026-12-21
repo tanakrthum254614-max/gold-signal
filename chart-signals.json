@@ -2,37 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1793625900000",
-   "createdAt": 1793625900000,
-   "expiresAt": 1793652300000,
-   "status": "loss",
-   "entryAt": 1793626200000,
-   "side": "SELL",
-   "entry": 3907.97,
-   "sl": 3922.97,
-   "tps": [
-    3904.22,
-    3892.97,
-    3877.97
-   ],
-   "tp": 3904.22,
-   "score": -3,
-   "priceAtSignal": 3902.97,
-   "fillBy": 1793627700000,
-   "limit": true,
-   "tf": "5m",
-   "risky": true,
-   "hit": 0,
-   "hitAt": [],
-   "stop": 3922.97,
-   "realized": 0,
-   "pnl": -15,
-   "last": 3911.37,
-   "closedBy": "sl",
-   "exitPrice": 3922.97,
-   "exitAt": 1793626500000
-  },
-  {
    "id": "1h-1793628000000",
    "createdAt": 1793628000000,
    "expiresAt": 1793652300000,
@@ -17220,7 +17189,7 @@
    "id": "5m-1797856500000",
    "createdAt": 1797856500000,
    "expiresAt": 1797885900000,
-   "status": "active",
+   "status": "win",
    "entryAt": 1797858000000,
    "side": "SELL",
    "entry": 3642.66,
@@ -17237,15 +17206,17 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": 12.08,
-   "hit": 2,
+   "pnl": 1.25,
+   "hit": 1,
    "hitAt": [
-    1797858600000,
-    1797860700000
+    1797858300000
    ],
    "stop": 3642.66,
    "realized": 6.25,
-   "last": 3625.18
+   "last": 3625.18,
+   "closedBy": "be",
+   "exitPrice": 3642.66,
+   "exitAt": 1797858600000
   },
   {
    "id": "30m-1797865200000",
@@ -17275,6 +17246,28 @@
    "stop": 3645.48,
    "realized": 0,
    "last": 3631.37
+  },
+  {
+   "id": "5m-1797875400000",
+   "createdAt": 1797875400000,
+   "expiresAt": 1797885900000,
+   "status": "pending",
+   "entryAt": 1797875400000,
+   "side": "SELL",
+   "entry": 3628.85,
+   "sl": 3643.85,
+   "tps": [
+    3625.1,
+    3613.85,
+    3598.85
+   ],
+   "tp": 3625.1,
+   "score": -5,
+   "priceAtSignal": 3623.85,
+   "fillBy": 1797877200000,
+   "limit": true,
+   "tf": "5m",
+   "risky": true
   }
  ],
  "brakes": {
@@ -17283,8 +17276,8 @@
    "until": null
   }
  },
- "updatedAt": 1797875121523,
+ "updatedAt": 1797875421576,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1797860121888
+ "lineAt": 1797875421576
 }
