@@ -2,30 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1793386500000",
-   "createdAt": 1793386500000,
-   "expiresAt": 1793389500000,
-   "status": "expired",
-   "entryAt": 1793386500000,
-   "side": "SELL",
-   "entry": 3885.05,
-   "sl": 3900.05,
-   "tps": [
-    3881.3,
-    3870.05,
-    3855.05
-   ],
-   "tp": 3881.3,
-   "score": -5,
-   "priceAtSignal": 3880.05,
-   "fillBy": 1793388300000,
-   "limit": true,
-   "tf": "5m",
-   "paused": true,
-   "risky": true,
-   "pnl": 0
-  },
-  {
    "id": "5m-1793601300000",
    "createdAt": 1793601300000,
    "expiresAt": 1793652300000,
@@ -17276,7 +17252,7 @@
    "id": "5m-1797840000000",
    "createdAt": 1797840000000,
    "expiresAt": 1797885900000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1797840000000,
    "side": "SELL",
    "entry": 3657.23,
@@ -17294,6 +17270,29 @@
    "tf": "5m",
    "risky": true,
    "pnl": 0
+  },
+  {
+   "id": "30m-1797841800000",
+   "createdAt": 1797841800000,
+   "expiresAt": 1797885900000,
+   "status": "pending",
+   "entryAt": 1797841800000,
+   "side": "SELL",
+   "entry": 3648.96,
+   "sl": 3663.96,
+   "tps": [
+    3645.21,
+    3633.96,
+    3618.96
+   ],
+   "tp": 3645.21,
+   "score": -5,
+   "priceAtSignal": 3643.96,
+   "fillBy": 1797845400000,
+   "limit": true,
+   "tf": "30m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
@@ -17302,8 +17301,14 @@
    "until": null
   }
  },
- "updatedAt": 1797841521812,
+ "updatedAt": 1797841822505,
  "resetAt": 1792460907843,
- "lineQueue": [],
+ "lineQueue": [
+  {
+   "at": 1797841822505,
+   "tf": "5m",
+   "text": "❌ ยกเลิก 5 นาที 🔴 Sell รอเข้าที่ 3,657.23 — ราคาไม่ถึงภายในเวลา\n→ ลบคำสั่ง Limit ที่ตั้งไว้ได้เลย"
+  }
+ ],
  "lineAt": 1797841521812
 }
