@@ -17274,18 +17274,18 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": -7.57,
+   "pnl": -6.13,
    "hit": 0,
    "hitAt": [],
    "stop": 3647.27,
    "realized": 0,
-   "last": 3654.7000000000003
+   "last": 3656.1400000000003
   },
   {
    "id": "5m-1797831600000",
    "createdAt": 1797831600000,
    "expiresAt": 1797885900000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1797831600000,
    "side": "SELL",
    "entry": 3660.91,
@@ -17311,8 +17311,14 @@
    "until": null
   }
  },
- "updatedAt": 1797833121615,
+ "updatedAt": 1797833421662,
  "resetAt": 1792460907843,
- "lineQueue": [],
+ "lineQueue": [
+  {
+   "at": 1797833421662,
+   "tf": "5m",
+   "text": "❌ ยกเลิก 5 นาที 🔴 Sell รอเข้าที่ 3,660.91 — ราคาไม่ถึงภายในเวลา\n→ ลบคำสั่ง Limit ที่ตั้งไว้ได้เลย"
+  }
+ ],
  "lineAt": 1797831621801
 }
