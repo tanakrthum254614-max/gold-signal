@@ -17213,7 +17213,7 @@
    "createdAt": 1798124700000,
    "expiresAt": 1798145100000,
    "status": "active",
-   "entryAt": 1798126200000,
+   "entryAt": 1798127400000,
    "side": "BUY",
    "entry": 3640.63,
    "sl": 3625.63,
@@ -17229,12 +17229,12 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": -7.98,
+   "pnl": -8.56,
    "hit": 0,
    "hitAt": [],
    "stop": 3625.63,
    "realized": 0,
-   "last": 3632.649902
+   "last": 3632.070068
   },
   {
    "id": "5m-1798128300000",
@@ -17291,7 +17291,7 @@
    "id": "5m-1798132800000",
    "createdAt": 1798132800000,
    "expiresAt": 1798145100000,
-   "status": "pending",
+   "status": "active",
    "entryAt": 1798132800000,
    "side": "SELL",
    "entry": 3637.18,
@@ -17308,12 +17308,25 @@
    "limit": true,
    "tf": "5m",
    "risky": true,
-   "pnl": 0
+   "pnl": 4.66,
+   "hit": 1,
+   "hitAt": [
+    1798134600000
+   ],
+   "stop": 3637.18,
+   "realized": 1.25,
+   "last": 3632.070068
   }
  ],
  "brakes": {},
- "updatedAt": 1798134358352,
+ "updatedAt": 1798134622458,
  "resetAt": 1792460907843,
- "lineQueue": [],
+ "lineQueue": [
+  {
+   "at": 1798134622458,
+   "tf": "5m",
+   "text": "✅ 5 นาที 🔴 Sell (เข้า 3,637.18) ถึง TP1 3,633.43 แล้ว\n→ เลื่อน SL ไปที่ทุน 3,637.18 · ที่เหลือถือต่อไป TP2 3,622.18"
+  }
+ ],
  "lineAt": 1798134322354
 }
