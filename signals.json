@@ -2375,7 +2375,8 @@
    ],
    "source": "investing.com",
    "alerts": {
-    "entry": 1798177392994
+    "entry": 1798177392994,
+    "exit": 1798231823035
    },
    "market": true,
    "side": "BUY",
@@ -2392,7 +2393,7 @@
    "entryAt": 1798177392994
   }
  ],
- "updatedAt": 1798177392994,
+ "updatedAt": 1798231823035,
  "summary": {
   "total": 56,
   "traded": 56,
