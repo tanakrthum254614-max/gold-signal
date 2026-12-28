@@ -2410,7 +2410,9 @@
    ],
    "source": "investing.com",
    "alerts": {
-    "entry": 1798437593626
+    "entry": 1798437593626,
+    "tp1": 1798447821994,
+    "exit": 1798447821994
    },
    "market": true,
    "side": "SELL",
@@ -2423,64 +2425,34 @@
    ],
    "tp": 3590.04,
    "stars": 5,
-   "status": "active",
-   "entryAt": 1798437593626
+   "status": "win",
+   "entryAt": 1798437593626,
+   "closedBy": "be",
+   "exitPrice": 3605.04,
+   "exitAt": 1798446600000,
+   "hit": 1,
+   "hitAt": [
+    1798443900000
+   ],
+   "stop": 3605.04,
+   "pnl": 5
   }
  ],
- "updatedAt": 1798437593626,
+ "updatedAt": 1798447821994,
  "summary": {
-  "total": 56,
-  "traded": 56,
-  "wins": 33,
+  "total": 57,
+  "traded": 57,
+  "wins": 34,
   "losses": 23,
   "expired": 0,
-  "winRate": 59,
-  "pnl": 160.33,
-  "gross": 182.73,
+  "winRate": 60,
+  "pnl": 164.93,
+  "gross": 187.73,
   "spread": 0.4,
-  "avg": 2.86,
+  "avg": 2.89,
   "bestWin": 21.67,
   "worstLoss": -15,
   "last": [
-   {
-    "id": "2026-12-10",
-    "createdAt": 1796912131069,
-    "expiresAt": 1796935500000,
-    "rule": "market-trend",
-    "trendScore": -4,
-    "priceAtSignal": 3774.28,
-    "advisory": true,
-    "why": [
-     "investing.com วิเคราะห์ 8 ช่วงเวลา: บอก “ลง” 6 · “ขึ้น” 0",
-     "แนวโน้ม ระยะสั้น ขาลงแรง · ระยะกลาง ขาลง · ระยะยาว ขาลง",
-     "ทองแกว่งเฉลี่ยวันละ ~$104.09"
-    ],
-    "source": "investing.com",
-    "alerts": {
-     "entry": 1796912131069,
-     "exit": 1796913622098
-    },
-    "market": true,
-    "side": "SELL",
-    "entry": 3774.28,
-    "sl": 3789.28,
-    "tps": [
-     3759.28,
-     3754.28,
-     3744.28
-    ],
-    "tp": 3759.28,
-    "stars": 4,
-    "status": "loss",
-    "entryAt": 1796912131069,
-    "closedBy": "sl",
-    "exitPrice": 3789.28,
-    "exitAt": 1796913000000,
-    "hit": 0,
-    "hitAt": [],
-    "stop": 3789.28,
-    "pnl": -15
-   },
    {
     "id": "2026-12-11",
     "createdAt": 1797000720741,
@@ -2866,9 +2838,51 @@
     ],
     "stop": 3645.52,
     "pnl": 5
+   },
+   {
+    "id": "2026-12-28",
+    "createdAt": 1798437593626,
+    "expiresAt": 1798490700000,
+    "rule": "market-trend",
+    "trendScore": -5,
+    "priceAtSignal": 3605.04,
+    "advisory": true,
+    "why": [
+     "investing.com วิเคราะห์ 8 ช่วงเวลา: บอก “ลง” 7 · “ขึ้น” 0",
+     "แนวโน้ม ระยะสั้น ขาลง · ระยะกลาง ขาลงแรง · ระยะยาว ขาลงแรง",
+     "ทองแกว่งเฉลี่ยวันละ ~$88.81"
+    ],
+    "source": "investing.com",
+    "alerts": {
+     "entry": 1798437593626,
+     "tp1": 1798447821994,
+     "exit": 1798447821994
+    },
+    "market": true,
+    "side": "SELL",
+    "entry": 3605.04,
+    "sl": 3620.04,
+    "tps": [
+     3590.04,
+     3585.04,
+     3575.04
+    ],
+    "tp": 3590.04,
+    "stars": 5,
+    "status": "win",
+    "entryAt": 1798437593626,
+    "closedBy": "be",
+    "exitPrice": 3605.04,
+    "exitAt": 1798446600000,
+    "hit": 1,
+    "hitAt": [
+     1798443900000
+    ],
+    "stop": 3605.04,
+    "pnl": 5
    }
   ],
-  "tp1": 32,
+  "tp1": 33,
   "tp2": 27,
   "tp3": 17
  }
