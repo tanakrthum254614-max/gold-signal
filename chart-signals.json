@@ -16976,14 +16976,14 @@
    "limit": true,
    "tf": "1h",
    "risky": true,
-   "pnl": 16.99,
+   "pnl": 15.83,
    "hit": 1,
    "hitAt": [
     1798539600000
    ],
    "stop": 3611.61,
    "realized": 2.5,
-   "last": 3589.87
+   "last": 3591.62
   },
   {
    "id": "5m-1798523100000",
@@ -17198,7 +17198,7 @@
    "until": null
   }
  },
- "updatedAt": 1798546858104,
+ "updatedAt": 1798547121649,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798545922230
