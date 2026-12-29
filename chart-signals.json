@@ -17153,7 +17153,7 @@
    "id": "5m-1798566600000",
    "createdAt": 1798566600000,
    "expiresAt": 1798577100000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1798566600000,
    "side": "SELL",
    "entry": 3556.21,
@@ -17180,7 +17180,7 @@
    "until": null
   }
  },
- "updatedAt": 1798566921663,
+ "updatedAt": 1798568421674,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798565421860
