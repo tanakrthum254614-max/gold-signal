@@ -17118,7 +17118,7 @@
    "id": "30m-1798572600000",
    "createdAt": 1798572600000,
    "expiresAt": 1798577100000,
-   "status": "pending",
+   "status": "expired",
    "entryAt": 1798572600000,
    "side": "SELL",
    "entry": 3547.33,
@@ -17168,8 +17168,8 @@
    "until": null
   }
  },
- "updatedAt": 1798575321791,
+ "updatedAt": 1798576221185,
  "resetAt": 1792460907843,
  "lineQueue": [],
- "lineAt": 1798572622644
+ "lineAt": 1798576221185
 }
