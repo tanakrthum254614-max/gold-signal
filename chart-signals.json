@@ -17125,8 +17125,8 @@
    ],
    "stop": 3584.71,
    "realized": 2.5,
-   "pnl": 5.23,
-   "last": 3580.6200000000003
+   "pnl": 4.94,
+   "last": 3581.05
   },
   {
    "id": "5m-1798732800000",
@@ -17173,7 +17173,8 @@
    "limit": true,
    "tf": "5m",
    "paused": true,
-   "risky": true
+   "risky": true,
+   "pnl": 0
   }
  ],
  "brakes": {
@@ -17182,7 +17183,7 @@
    "until": null
   }
  },
- "updatedAt": 1798736721310,
+ "updatedAt": 1798737021328,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798731621417
