@@ -17089,12 +17089,12 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": -8.65,
+   "pnl": -7.98,
    "hit": 0,
    "hitAt": [],
    "stop": 3546.83,
    "realized": 0,
-   "last": 3553.18
+   "last": 3553.85
   },
   {
    "id": "30m-1798713000000",
@@ -17150,7 +17150,7 @@
    "until": null
   }
  },
- "updatedAt": 1798715421890,
+ "updatedAt": 1798715722312,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798713321683
