@@ -17159,7 +17159,7 @@
    "id": "5m-1798746900000",
    "createdAt": 1798746900000,
    "expiresAt": 1798836300000,
-   "status": "active",
+   "status": "expired",
    "entryAt": 1798749900000,
    "side": "BUY",
    "entry": 3572.52,
@@ -17177,7 +17177,7 @@
    "tf": "5m",
    "paused": true,
    "risky": true,
-   "pnl": 4.07,
+   "pnl": 0,
    "hit": 1,
    "hitAt": [
     1798751400000
@@ -17193,7 +17193,7 @@
    "until": null
   }
  },
- "updatedAt": 1798764321613,
+ "updatedAt": 1798764361767,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798731621417
