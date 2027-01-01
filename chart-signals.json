@@ -2,40 +2,6 @@
  "startedAt": 1792429200000,
  "trades": [
   {
-   "id": "5m-1794484500000",
-   "createdAt": 1794484500000,
-   "expiresAt": 1794516300000,
-   "status": "win",
-   "entryAt": 1794484800000,
-   "side": "SELL",
-   "entry": 3945.75,
-   "sl": 3960.75,
-   "tps": [
-    3942,
-    3930.75,
-    3915.75
-   ],
-   "tp": 3942,
-   "score": -6,
-   "priceAtSignal": 3940.75,
-   "fillBy": 1794486300000,
-   "limit": true,
-   "tf": "5m",
-   "paused": true,
-   "risky": true,
-   "pnl": 1.25,
-   "hit": 1,
-   "hitAt": [
-    1794485700000
-   ],
-   "stop": 3945.75,
-   "realized": 0,
-   "last": 3943.06,
-   "closedBy": "be",
-   "exitPrice": 3945.75,
-   "exitAt": 1794486000000
-  },
-  {
    "id": "5m-1794486300000",
    "createdAt": 1794486300000,
    "expiresAt": 1794516300000,
@@ -17178,6 +17144,29 @@
    "paused": true,
    "risky": true,
    "pnl": 0
+  },
+  {
+   "id": "5m-1798773000000",
+   "createdAt": 1798773000000,
+   "expiresAt": 1798836300000,
+   "status": "pending",
+   "entryAt": 1798773000000,
+   "side": "BUY",
+   "entry": 3568.7,
+   "sl": 3553.7,
+   "tps": [
+    3572.45,
+    3583.7,
+    3598.7
+   ],
+   "tp": 3572.45,
+   "score": 4,
+   "priceAtSignal": 3573.7,
+   "fillBy": 1798776600000,
+   "limit": true,
+   "tf": "5m",
+   "paused": true,
+   "risky": true
   }
  ],
  "brakes": {
@@ -17186,7 +17175,7 @@
    "until": null
   }
  },
- "updatedAt": 1798772721225,
+ "updatedAt": 1798773021324,
  "resetAt": 1792460907843,
  "lineQueue": [],
  "lineAt": 1798731621417
