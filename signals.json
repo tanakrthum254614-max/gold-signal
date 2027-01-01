@@ -2560,9 +2560,39 @@
    "hitAt": [],
    "stop": 3552.66,
    "pnl": -15
+  },
+  {
+   "id": "2027-01-01",
+   "createdAt": 1798785097832,
+   "expiresAt": 1798836300000,
+   "rule": "market-trend",
+   "trendScore": -2,
+   "priceAtSignal": 3577.63,
+   "advisory": true,
+   "why": [
+    "แนวโน้ม ระยะสั้น ไซด์เวย์ · ระยะกลาง ไซด์เวย์ · ระยะยาว ขาลงแรง",
+    "ทองแกว่งเฉลี่ยวันละ ~$73.06"
+   ],
+   "source": "binance",
+   "alerts": {
+    "entry": 1798785097832
+   },
+   "market": true,
+   "side": "SELL",
+   "entry": 3577.63,
+   "sl": 3592.63,
+   "tps": [
+    3562.63,
+    3557.63,
+    3547.63
+   ],
+   "tp": 3562.63,
+   "stars": 3,
+   "status": "active",
+   "entryAt": 1798785097832
   }
  ],
- "updatedAt": 1798713321623,
+ "updatedAt": 1798785097832,
  "summary": {
   "total": 60,
   "traded": 60,
