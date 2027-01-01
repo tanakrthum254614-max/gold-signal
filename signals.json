@@ -2575,7 +2575,8 @@
    ],
    "source": "binance",
    "alerts": {
-    "entry": 1798785097832
+    "entry": 1798785097832,
+    "exit": 1798836622518
    },
    "market": true,
    "side": "SELL",
@@ -2592,7 +2593,7 @@
    "entryAt": 1798785097832
   }
  ],
- "updatedAt": 1798785097832,
+ "updatedAt": 1798836622518,
  "summary": {
   "total": 60,
   "traded": 60,
