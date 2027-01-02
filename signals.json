@@ -2590,10 +2590,13 @@
    "tp": 3562.63,
    "stars": 3,
    "status": "active",
-   "entryAt": 1798785097832
+   "entryAt": 1798785097832,
+   "hit": 0,
+   "stop": 3592.63,
+   "pnl": 0
   }
  ],
- "updatedAt": 1798836923091,
+ "updatedAt": 1798872950539,
  "summary": {
   "total": 60,
   "traded": 60,
